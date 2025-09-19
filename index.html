@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title> Mobile UI </title>
+        <link rel="stylesheet" href="demo.css">
+        <link rel="icon" href="icon.png">
+        <meta charset="utf-8">
+        <meta name="Authur" content="ShotoFish">
+        <meta name="Viewport" content="width=device-width, initial-scale=1.0">
+        <!-- INFORMATION -->
+        <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-solid-rounded/css/uicons-solid-rounded.css'>
+        <!-- SETTING -->
+        <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-solid-rounded/css/uicons-solid-rounded.css'>
+        <!-- PLAY -->
+        <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-solid-rounded/css/uicons-solid-rounded.css'> 
+        <!-- HOME -->
+        <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-bold-straight/css/uicons-bold-straight.css'>
+    </head>
+
+    <body>
+        <!-- Page 1 -->
+        <div id="screen1" class="screen active">
+            <div style="margin-top: -300px;">
+                <button id="startBtn"> 
+                    <i class="fi fi-sr-play"> </i>    
+                </button>
+                <button id="setupBtn">
+                    <i class="fi fi-sr-settings"> </i>
+                </button>
+                <button>  
+                    <i class="fi fi-sr-exclamation"> </i>
+                </button>
+            </div>
+        </div>
+        <!-- Page 2 -->
+        <div id="screen2" class="screen">
+            <div class="home" id="homeBtn">
+                <i class="fi fi-bs-exit"> </i>  
+            </div>
+            <div class="timer-box">
+                <input type="number" id="secondsInput" placeholder="Enter Time">
+                <button id="countdownBtn"> PLAY </button>
+                <div class="time-display" id="timeDisplay"> 0 </div>
+            </div>
+        </div>
+        <!-- Page 3 -->
+        <div id="screenSetup" class="screen" style="display:none; margin-top: -300px;">
+            <div class="home" id="homeBtnSetup">
+                <i class="fi fi-bs-exit"> </i>
+            </div>
+            <br><br>
+            <div class="setup-container box">
+                <div class="form-group">
+                    <label> SPEED : </label>
+                        <select id="speed">
+                            <option>0</option>
+                            <option>1</option>
+                            <option>2</option>
+                            <option>3</option>
+                            <option>4</option>
+                            <option>5</option>
+                            <option>6</option>
+                            <option>7</option>
+                            <option>8</option>
+                            <option>9</option>
+                        </select>
+                </div>
+                <div class="form-group">
+                    <label> LENGTH : </label>
+                        <input type="number" id="length" placeholder="Nhập số">
+                </div>
+                <div class="form-group">
+                    <label> UNIT : </label>
+                        <select id="unit">
+                            <option value="lan">lần</option>
+                            <option value="giay">giây</option>
+                        </select>
+                </div>
+                <div class="form-group">
+                    <label> QUANTITY : </label>
+                        <select id="quantity">
+                            <option>1</option>
+                            <option>2</option>
+                            <option>3</option>
+                            <option>4</option>
+                            <option>5</option>
+                            <option>6</option>
+                        </select>
+                </div>
+            </div>
+        </div>
+        <!-- Page 4 -->
+        <div id="screenHello" class="screen">
+            <div class="home" id="homeBtnHello" style="margin-top: -300px;">
+                <i class="fi fi-bs-exit"></i>
+            </div>
+        </div>
+        <script src="demo.js"> </script>
+    </body>
+</html>

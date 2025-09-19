@@ -1,0 +1,117 @@
+body 
+{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(to bottom right, #4fd1c5, #2563eb);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+button 
+{
+    display: block;
+    width: 200px;
+    margin: 30px auto;
+    padding: 15px;
+    background: #facc15;
+    color: black;
+    font-weight: bold;
+    font-size: 18px;
+    text-align: center;
+    border-radius: 15px;
+    cursor: pointer;
+}
+button:active 
+{
+    background: red;
+}
+.but
+{
+    margin-top: 70px;
+}
+.home 
+{
+    font-size: 30px; cursor: pointer; margin-top: 20px; color: white;
+}
+.timer-box 
+{
+    margin-top: 80px;
+}
+.time-display 
+{
+    margin-top: 30px; font-size: 40px; color: white; font-weight: bold;
+}
+.screen 
+{ 
+    display: none; width: 100%; text-align: center; 
+}
+.active 
+{ 
+    display: block; 
+}
+button i 
+{
+    margin-right: 6px; 
+    font-size: 18px;  
+}
+#screen2 
+{
+    margin-top: -300px;
+}
+.setup-container 
+{
+    margin-top: 20px;
+    margin-right: 20px;
+    font-size: 18px;
+    color: purple;
+}
+select, input 
+{
+    width: 90px;
+    flex: 1;                   
+    padding: 8px 12px;
+    font-size: 15px;
+    border-radius: 8px;
+    border: none;
+    text-align: center;
+}
+.screen 
+{
+    display: none;
+}
+.screen.active 
+{
+    display: block;
+}
+.form-group 
+{
+    display: flex;              
+    align-items: center;        
+    margin-bottom: 15px;
+}
+label 
+{
+    width: 150px;
+    font-weight: bold;
+    color: #d9e0a4;
+    text-align: center;         
+    margin-right: 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.box 
+{
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    border-left: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 5px 5px 30px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    border-radius: 15px;
+    max-width: 300px;
+    margin: auto; 
+}
+
+
+
